@@ -1,4 +1,6 @@
 # Prerequisites
+To be able to install and use the Deakin Detonator Tool several prerequisite libraries will need to be installed.
+If you have all the prerequisites for Tauri installed please proceed onto the next section.
 
 1.	Update package list
 
@@ -42,6 +44,7 @@
 ``` 
 
 # Installing the Deakin Detonator Tool
+Once all requisites have been installed you are now able to install the DDT
 
 6.	Close current terminal, Open a new one
 
