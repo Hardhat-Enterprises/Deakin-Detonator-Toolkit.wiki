@@ -1,7 +1,7 @@
 DDT
 
 - [[Home]]
-- [[Instillation]]
+- [[🔧Installation]]
 - [[Developing Tools]]
   - [[Developing Tools#Conceptualising]]
   - [[Developing Tools#Development]]
