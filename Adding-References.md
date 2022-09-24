@@ -2,4 +2,7 @@ Unless you’re a cyber sec wiz, chances are you may be borrowing some things fr
 
 The references can be found in ‘References.tsx’ under src/pages/References.tsx
 
-The refencing styles used is a simple: Name, Description, and URL source. The description should refer to what the item referenced is, for example; “TypeScript is a typed superset of JavaScript”
+The refencing styles used is a simple: Name, Description, and URL source. The description should refer to what the item referenced is, for example; 
+```
+“TypeScript is a typed superset of JavaScript”
+```
