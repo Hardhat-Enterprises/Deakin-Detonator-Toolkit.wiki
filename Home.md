@@ -1,3 +1,4 @@
+# The Deakin Detonator Tool
 The Deakin detonator tool is an application developed for penetration testing using a graphical user interface as well as the aim to combine as many tools into the one application as possible 
 
 This repo houses the new version of the Deakin Detonator Toolkit application built with Modern Web technologies, shipping as a native desktop application.
