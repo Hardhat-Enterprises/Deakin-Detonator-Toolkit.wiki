@@ -1,6 +1,6 @@
 DDT
 
-- [[Home]]
+- [[🧰 Home]]
 - [[🔧Installation]]
 - [[User Guide]]
 - [[How to approve changes and merges]]
