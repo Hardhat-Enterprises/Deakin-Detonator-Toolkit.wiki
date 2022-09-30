@@ -36,3 +36,6 @@ TheDDT features a number of useful tools that can assist with penetration testin
 * ARP Spoofing
 
 To launch a tool, simply click the ![](https://cdn.discordapp.com/attachments/880310365961998346/1025377337224724541/unknown.png) icon to begin execution.
+
+## Nmap:
+Nmap is a network scanning tool that allows a user to discover everything connected to a network and receive a wide variety of information about what is connected. The tool utilises several scanning techniques that include but are not limited toUDP, TCP connect(), TCP SYN (half-open)and FTP. Nmap offers several advanced features including an Operating System (OS) detection and Firewall status check and provides a number of scan types.
