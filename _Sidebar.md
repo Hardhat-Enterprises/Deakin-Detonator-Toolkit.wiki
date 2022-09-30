@@ -1,4 +1,4 @@
-DDT
+## Table of Contents
 
 - [[🧰Home]]
 - [[🔧Installation]]
