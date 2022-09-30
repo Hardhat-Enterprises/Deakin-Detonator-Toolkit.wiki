@@ -11,11 +11,11 @@ We have simplified the penetration testing experience for both newcomers who are
 ### Executing the Toolkit:
 Upon executing the toolkit, the user will be met witha Graphical User Interface (GUI) that has been built with use of Mantine, ReactJS and TypeScript, and shipped as a desktop client via Tauri. 
 
-The Aboutpage will be displayed on default.
+The **About** page will be displayed on default.
 
-!!!
+![](https://cdn.discordapp.com/attachments/880310365961998346/1025376993761579100/unknown.png)
 
-The toolkit includes 5 sections About/ Tools/ Attack Vectors/ Walkthroughs/ Referencesand features an option to switch between Light and Dark mode.
+The toolkit includes 5 sections **About/ Tools/ Attack Vectors/ Walkthroughs/ References** and features an option to switch between Light and Dark mode.
 
 
 
@@ -35,4 +35,4 @@ TheDDT features a number of useful tools that can assist with penetration testin
 * SMG-Ghost Scanner
 * ARP Spoofing
 
-To launch a tool, simply click the !!! icon to begin execution.
+To launch a tool, simply click the ![](https://cdn.discordapp.com/attachments/880310365961998346/1025377337224724541/unknown.png) icon to begin execution.
