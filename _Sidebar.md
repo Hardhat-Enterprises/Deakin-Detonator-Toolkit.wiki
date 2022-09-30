@@ -2,6 +2,8 @@
 
 - [[🧰Home]]
 - [[🔧Installation]]
+   - [[🔧Installation#Prerequisites]]
+   - [[🔧Installation#Installing the Deakin Detonator Tool]]
 - [[👥User Guide]]
 - [[✔️How to approve changes and merges]]
 - [[🛠️Exploit Development]]
