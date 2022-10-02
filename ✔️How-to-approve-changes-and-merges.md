@@ -1,3 +1,4 @@
+![](https://media.discordapp.net/attachments/880310365961998346/1026089848169316403/APPROVING_MERGES.png)
 # Finding Requests
 ****Note This section is only for Senior Developers***
 
