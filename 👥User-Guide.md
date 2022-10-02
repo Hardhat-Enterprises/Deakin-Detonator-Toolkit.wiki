@@ -1,5 +1,4 @@
-By Kyle Durst
-
+![](https://cdn.discordapp.com/attachments/880310365961998346/1026089849335332904/USER_GUIDE.png)
 # Introduction
 ### About the Toolkit:
 In its simplest definition, Deakin Detonator Toolkit is a penetration testing toolkit. 
