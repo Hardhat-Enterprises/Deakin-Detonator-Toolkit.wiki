@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/880310365961998346/1026092389795901470/TAURI_AND_THE_GUI.png)
 # Getting Started with Tauri for GUI
 The Deakin detonator tool uses Tauri for all GUI development. Tauri id designed to use conventional JavaScript frameworks for front end to then be packaged for a desktop release with a light weight rust back end.
 
