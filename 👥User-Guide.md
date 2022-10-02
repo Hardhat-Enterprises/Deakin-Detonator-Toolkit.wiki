@@ -39,3 +39,29 @@ To launch a tool, simply click the ![](https://cdn.discordapp.com/attachments/88
 
 ## Nmap:
 Nmap is a network scanning tool that allows a user to discover everything connected to a network and receive a wide variety of information about what is connected. The tool utilises several scanning techniques that include but are not limited toUDP, TCP connect(), TCP SYN (half-open)and FTP. Nmap offers several advanced features including an Operating System (OS) detection and Firewall status check and provides a number of scan types.
+
+![](https://cdn.discordapp.com/attachments/880310365961998346/1025984757827379260/unknown.png)
+* Step 1: Enter an IP or Hostname.Eg: 127.0.0.1
+* Step 2: Enter a Port number.Eg: 5173
+* Step 3: Pick a scan speed-Note; Higher speeds require a fasterhost network.T0 -Paranoid / T1 -Sneaky / T2 -Polite / T3 -Normal / T4 -Aggressive / T5 -InsaneEg: T2S
+* tep 4: Select the type of scan to perform.Eg: Operating System
+* Step 5: Click Scanto commence the Nmap operation.
+* Step 6: View the Output block below to view the results of the Scan. 
+
+![](https://cdn.discordapp.com/attachments/880310365961998346/1025984914962788422/unknown.png)
+
+## SMB Enumeration:
+SMB (Server Message Block) represents a network protocol widely used for providing shared access across files, printers, and serial ports within a network. This tool acts to enumerate an SMB server in order for potential vulnerabilities or misconfigurations tobe identified. 
+
+### How to use SMB Enumeration:
+
+![](https://media.discordapp.net/attachments/880310365961998346/1026010235787296869/unknown.png)
+
+* Step 1:Enter an IP or Hostname.Eg: 127.0.0.1
+* Step 2:Enter a Port number.Eg: 445
+* Step 3: Pick a scan speed -Note; Higher speeds require a faster host network.T0 -Paranoid / T1 -Sneaky / T2 -Polite / T3 -Normal / T4 -Aggressive / T5 -InsaneEg: T3
+* Step 4:Select an SMB Enumeration Script to run against the target.Eg: smb-flood.nse
+* Step 5: Click Scanto commence the SMB Enumeration operation.
+* Step 6: View the Output block below to view the results of the Scan. 
+
+![](https://cdn.discordapp.com/attachments/880310365961998346/1026010294939570206/unknown.png)
