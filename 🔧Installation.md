@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/880310365961998346/1026089848941060106/INSTALLATION.png)
 # Prerequisites
 To be able to install and use the Deakin Detonator Tool several prerequisite libraries will need to be installed.
 If you have all the prerequisites for Tauri installed please proceed onto the next section.
